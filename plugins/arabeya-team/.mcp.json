@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "arabeya": { "type": "http", "url": "https://arabeya.pro/api/mcp" }
+  }
+}

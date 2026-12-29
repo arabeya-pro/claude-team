@@ -1,0 +1,14 @@
+{
+  "name": "arabeya-team",
+  "displayName": "فريق عربيّة",
+  "version": "1.0.0",
+  "description": "خمسة موظفين يعملون على منصتك في عربيّة: التسويق، والمتابعة، والبرامج، وخدمة العملاء، والتحليلات. لا يُنشر ولا يُرسل شيء إلا بموافقتك · Five AI staff that work on your Arabeya platform; nothing is published or sent without your approval.",
+  "author": {
+    "name": "عربيّة · Arabeya",
+    "url": "https://arabeya.pro"
+  },
+  "homepage": "https://arabeya.pro",
+  "license": "Proprietary",
+  "privacyPolicyUrl": "https://arabeya.pro/legal/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "arabeya",
+  "description": "إضافات عربيّة لـ Claude · Arabeya plugins for Claude",
+  "owner": { "name": "عربيّة · Arabeya", "url": "https://arabeya.pro" },
+  "plugins": [
+    {
+      "name": "arabeya-team",
+      "source": "./plugins/arabeya-team",
+      "displayName": "فريق عربيّة",
+      "description": "خمسة موظفين لمنصتك على عربيّة: التسويق، والمتابعة، والبرامج، وخدمة العملاء، والتحليلات · Five AI staff for your Arabeya platform",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
